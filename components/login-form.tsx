@@ -23,6 +23,7 @@ export default function LoginForm() {
     <form action={formAction} className="space-y-3">
       <div className="rounded-lg px-6 pb-4 pt-8 w-full lg:w-lg">
         <h1 className="mb-3 text-2xl">Please log in to continue.</h1>
+        <span>For guest log-in, use email guest@diddit.com and password guest@diddit</span>
         <FormInput
           type="email"
           icon={

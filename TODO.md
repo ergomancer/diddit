@@ -33,7 +33,7 @@
 
 ## - [ ] Miscellaneous
 
-- [ ] Portfolio Addition
+- [x] Portfolio Addition
 - [ ] Progressive Web App/Apple Web App specification
 - [ ] SEO
 - [ ] Portfolio Updating
